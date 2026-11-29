@@ -28,7 +28,7 @@ Bu liste, **Bilinçli Teknoloji Tüketicileri (BTT)** topluluğunun üyeleri tar
 
 BTT üyeleri tarafından geliştirilen işletim sistemleri ve dağıtımlar.
 
-* **[Ankora OS](https://github.com/Ankora-Linux/Ankora)** — Devuan 5 Tabanlı Kendi Web Tabanlı Masaüstü Ortamı Olan İşletim Sistemi.
+* **[Ankora OS](https://github.com/Ankora-Linux/Ankora)** — Devuan 6 Tabanlı Kendi Web Tabanlı Masaüstü Ortamı Olan İşletim Sistemi.
 * **[Tunix](https://github.com/tunixos/tunix)** — Linux ABI uyumluluğunu hedefleyen, sıfırdan yazılmış bir işletim sistemi projesi.
 
 ## Yazılımlar
